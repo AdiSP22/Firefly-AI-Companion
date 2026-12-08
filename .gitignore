@@ -1,0 +1,132 @@
+﻿# Firefly - Private Data
+/data/
+/logs/
+/downloads/
+/outputs/
+/config/private/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+**/credentials.json
+**/secrets.json
+**/accounts.json
+**/tokens.json
+**/api_keys.json
+save kode ganti akun.txt
+
+# Python environments
+/.venv/
+/neural_lab_env/
+**/venv/
+**/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Runtime binaries and models
+/runtime/*
+!/runtime/manifests/
+!/runtime/manifests/**
+!/runtime/README.md
+/models/
+*.gguf
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.bin
+*.exe
+*.dll
+*.msi
+
+# Training data and production state
+/training/dataset*/
+/training/models/
+/Genesis_Factory_V4/backups/
+/Genesis_Factory_V4/exports/
+/Genesis_Factory_V4/reports/
+/Genesis_Factory_V4/sandbox*/
+/Genesis_Factory_V4/benchmark_*
+/firefly_neural_report.json
+
+# Backups and archives
+backup*/
+*.bak
+*.bak_*
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.diff
+*.tmp
+
+# Development caches
+node_modules/
+dist/
+build/
+.cache/
+.idea/
+.vscode/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Creator private launcher
+/run_developer.bat
+
+# Firefly Advanced Distribution Protection
+
+# Private training datasets
+/training/v3/
+/training/dataset*/
+/training/models/
+**/train.jsonl
+**/validation.jsonl
+
+# Internal source audit inventory
+/docs/singularity/inventory/
+/daftar_source.txt
+/qwen3-original.txt
+
+# Internal patch reports
+/LAPORAN_*.md
+
+# Private creator credentials
+/creator_private/
+**/creator_private_key*
+**/creator_credentials*
+**/creator_identity_private*
+
+# Character assets pending license review
+/app/static/models/firefly/
+/app/static/motions/
+
+# Additional private state
+**/chat_history.json
+**/conversation_history.json
+**/memory.json
+**/user_profile.json
+**/session.json
+**/cookies.json
+**/auth_token.json
+**/config.local.json
+
